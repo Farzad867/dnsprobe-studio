@@ -1,0 +1,91 @@
+# Curated list of publicly documented DNS, DoT, and DoH resolvers.
+# Formats supported:
+#   IP              -> UDP/53 (and optional TCP/53)
+#   IP:PORT         -> UDP/PORT
+#   CIDR            -> e.g. 192.168.1.0/24 (for authorized local/private subnets)
+#   tls://HOST[:853]-> DNS-over-TLS (DoT)
+#   https://URL     -> DNS-over-HTTPS (DoH)
+
+# --- Global Public UDP/53 Resolvers ---
+1.1.1.1
+1.0.0.1
+8.8.8.8
+8.8.4.4
+9.9.9.9
+149.112.112.112
+208.67.222.222
+208.67.220.220
+94.140.14.14
+94.140.15.15
+76.76.2.0
+76.76.10.0
+185.222.222.222
+45.11.45.11
+185.228.168.9
+185.228.169.9
+64.6.64.6
+64.6.65.6
+8.26.56.26
+8.20.247.20
+4.2.2.1
+4.2.2.2
+4.2.2.3
+4.2.2.4
+4.2.2.5
+4.2.2.6
+77.88.8.8
+77.88.8.1
+223.5.5.5
+223.6.6.6
+119.29.29.29
+194.242.2.2
+84.200.69.80
+84.200.70.40
+91.239.100.100
+89.233.43.71
+1.1.1.2
+1.0.0.2
+9.9.9.10
+149.112.112.10
+
+# --- Public Iranian / Domestic DNS Resolvers ---
+178.22.122.100
+185.51.200.2
+78.157.42.100
+78.157.42.101
+10.202.10.10
+10.202.10.11
+10.202.10.202
+10.202.10.102
+185.55.226.26
+185.55.225.25
+217.218.127.127
+217.218.155.155
+
+# --- Public DNS-over-TLS (DoT) ---
+tls://1.1.1.1:853
+tls://1.0.0.1:853
+tls://8.8.8.8:853
+tls://8.8.4.4:853
+tls://9.9.9.9:853
+tls://dns.adguard-dns.com:853
+tls://dns.quad9.net:853
+tls://dns.mullvad.net:853
+tls://dns.sb:853
+tls://freedns.controld.com:853
+tls://dot.libredns.gr:853
+
+# --- Public DNS-over-HTTPS (DoH) ---
+https://cloudflare-dns.com/dns-query
+https://1.1.1.1/dns-query
+https://dns.google/dns-query
+https://8.8.8.8/dns-query
+https://dns.quad9.net/dns-query
+https://dns.adguard-dns.com/dns-query
+https://dns.mullvad.net/dns-query
+https://doh.dns.sb/dns-query
+https://freedns.controld.com/p0
+https://doh.opendns.com/dns-query
+https://doh.libredns.gr/dns-query
+https://wikimedia-dns.org/dns-query
+https://dns.alidns.com/dns-query

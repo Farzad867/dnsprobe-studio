@@ -1,0 +1,4 @@
+# Optional: required only for Shadowsocks (AEAD / SS-2022 / Stream) and VMess AEAD.
+# DNS / dnstt / Slipstream / iodine / SOCKS5 / SOCKS4 / HTTP / HTTPS / Trojan / VLESS / MTProto
+# work with 100% Python standard library (zero external dependencies).
+cryptography>=41.0.0
