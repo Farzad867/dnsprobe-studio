@@ -16,6 +16,16 @@
 
 ---
 
+## پیش‌نمایش پنل وب
+
+### ۱. تب تست DNS / dnstt / Slipstream / iodine
+![DNSProbe Studio - DNS Panel](screenshots/dns-panel.png)
+
+### ۲. تب تست پروکسی / Shadowsocks / V2Ray / رنج IP (CIDR)
+![DNSProbe Studio - Proxy & Shadowsocks Panel](screenshots/proxy-panel.png)
+
+---
+
 ## آموزش اجرا روی لینوکس (Linux)
 
 ### ۱. پیش‌نیازها (Python 3 و Git)
