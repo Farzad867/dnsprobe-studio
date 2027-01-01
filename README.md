@@ -28,36 +28,31 @@
 
 ## آموزش اجرا روی لینوکس (Linux)
 
-### ۱. پیش‌نیازها (Python 3 و Git)
-- **Ubuntu / Debian:**
+### ۱. نصب پیش‌نیازها (بدون نیاز به `pip` و بدون خطای PEP 668)
+- **Ubuntu / Debian / Linux Mint / Kali:**
   ```bash
-  sudo apt update && sudo apt install -y python3 python3-pip git
+  sudo apt update && sudo apt install -y python3 python3-cryptography git
   ```
-- **Arch Linux / Manjaro:**
+- **Arch Linux / Manjaro / CachyOS:**
   ```bash
   sudo pacman -S --needed python python-cryptography git
   ```
-- **Fedora:**
+- **Fedora / RHEL / Rocky:**
   ```bash
   sudo dnf install -y python3 python3-cryptography git
   ```
 
-### ۲. دانلود و نصب
+### ۲. دانلود و اجرا
 ```bash
 git clone https://github.com/Farzad867/dnsprobe-studio.git
 cd dnsprobe-studio
-pip3 install -r requirements.txt   # (در Arch/Fedora بالا نصب شد، نیازی نیست)
-```
-
-### ۳. اجرای پنل وب
-```bash
 python3 server.py
 ```
 سپس در مرورگر باز کنید:
 ```text
 http://127.0.0.1:8787/
 ```
-*(برای پورت دلخواه: `python3 server.py --port 9090`)*
+*(برای پورت دلخواه: `python3 server.py --port 9090` — اگر روی توزیع دیگری هستید که بسته سیستمی نداشت، می‌توانید از `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/python server.py` استفاده کنید.)*
 
 ---
 
@@ -99,12 +94,12 @@ http://127.0.0.1:8787/
 > **مهم:** نسخه گوگل‌پلی Termux قدیمی است؛ حتماً آخرین نسخه را از **F-Droid** یا گیت‌هاب رسمی [termux/termux-app](https://github.com/termux/termux-app/releases) نصب کنید.
 
 ### ۲. نصب پیش‌نیازها داخل Termux
-در محیط Termux دستورات زیر را یکی‌یکی بزنید:
+در محیط Termux دستورات زیر را بزنید:
 ```bash
-pkg update && pkg upgrade -y
+pkg update
 pkg install -y python git python-cryptography
 ```
-> **نکته طلایی:** نصب `python-cryptography` از طریق `pkg` نسخه آماده (از پیش کامپایل‌شده) را در چند ثانیه نصب می‌کند و دیگر نیازی به کامپایل سنگین با `pip` روی گوشی نیست!
+> **نکته مهم:** بسته `python-cryptography` به‌صورت رسمی و از پیش کامپایل‌شده در مخزن Termux وجود دارد؛ پس در چند ثانیه نصب می‌شود و نیاز به `pip` یا کامپایل سنگین روی گوشی ندارد.
 
 ### ۳. دریافت و اجرای پنل
 ```bash
